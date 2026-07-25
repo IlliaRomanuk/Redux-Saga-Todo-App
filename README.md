@@ -7,6 +7,9 @@ A task management application built with **React**, **Redux Toolkit**, **Redux-S
 The project focuses on asynchronous state management, CRUD operations with external API integration, form validation, and scalable frontend architecture.
 
 ---
+## Live Demo
+
+🔗 https://illiaromanuk.github.io/Redux-Saga-Todo-App/
 
 ## Core Features
 
